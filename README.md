@@ -1,5 +1,5 @@
 ## Ex. No: 7 – Configure Initial Router Settings
-# Date: ___________
+# Date: 24-11-2026
 ________________________________________
 # Objective
 To perform basic router configuration tasks in Cisco Packet Tracer including:<br>
@@ -80,7 +80,12 @@ ________________________________________
 ________________________________________
 # Output (Attach Screenshots)
 •	Console connection to router<br>
+<img width="959" height="502" alt="Screenshot 2026-12-12 110745" src="https://github.com/user-attachments/assets/4c13324a-869c-46d6-b5bb-7fdb2078c114" />
+
 •	Running configuration before and after<br>
+<img width="957" height="502" alt="image" src="https://github.com/user-attachments/assets/f67d5f41-e759-49c3-b0ea-da166ab95ee3" />
+
+
 •	MOTD banner display<br>
 •	Password prompts<br>
 •	Saved configuration in NVRAM and flash<br>
