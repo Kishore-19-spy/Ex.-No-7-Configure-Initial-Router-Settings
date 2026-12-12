@@ -16,7 +16,8 @@ ________________________________________<br>
 •	Console cable (RS-232 to Console)<br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot here showing Router R1 and PC with console connection)
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/8ab8fdc1-42ae-4a37-adac-a98a7eab883b" />
+
 ________________________________________
 # Procedure
 # Part 1: Verify the Default Router Configuration
